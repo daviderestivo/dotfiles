@@ -31,12 +31,16 @@ minor modifications, they can also be used on GNU/Linux.
 - poppler [[Link](https://poppler.freedesktop.org/)]
 - reattach-to-user-namespace [[Link](https://github.com/ChrisJohnsen/tmux-MacOSX-pasteboard)]
 - ripgrep [[Link](https://github.com/BurntSushi/ripgrep)]
-- rtv [[Link](https://github.com/michael-lazar/rtv)]
 - ruby [[Link](https://www.ruby-lang.org)]
 - sevenzip [[Link](https://7-zip.org)]
 - the_silver_searcher [[Link](https://geoff.greer.fm/ag/)]
 - tmux [[Link](https://github.com/tmux/tmux)]
 - tmux-mem-cpu-load [[Link](https://github.com/thewtex/tmux-mem-cpu-load)]
+- tmux-battery [[Link](https://github.com/tmux-plugins/tmux-battery)]
+- tmux-better-mouse-mode [[Link](https://github.com/NHDaly/tmux-better-mouse-mode)]
+- tmux-logging [[Link](https://github.com/tmux-plugins/tmux-logging)]
+- tmux-prefix-highlight [[Link](https://github.com/tmux-plugins/tmux-prefix-highlight)]
+- tpm (Tmux Plugin Manager) [[Link](https://github.com/tmux-plugins/tpm)]
 - tmuxinator [[Link](https://github.com/tmuxinator/tmuxinator)]
 - tmuxinator-completion [[Link](https://github.com/tmuxinator/tmuxinator)]
 - tree [[Link](https://oldmanprogrammer.net/source.php?dir=projects/tree)]
@@ -118,7 +122,6 @@ cd ~
 mkdir -p ~/bin
 mkdir -p ~/.config/bat
 mkdir -p ~/.config/mc
-mkdir -p ~/.config/rtv
 
 # Backup your current dotfiles
 cp ~/.bash_profile ~/.bash_profile.orig
@@ -126,7 +129,6 @@ cp ~/.bashrc ~/.bashrc.orig
 cp ~/.tmux.conf ~/.tmux.conf.orig
 cp ~/.config/mc/ini ~/.config/mc/ini.orig
 cp ~/.config/mc/mc.ext.ini ~/.config/mc/mc.ext.ini.orig
-cp ~/.config/rtv/rtv.cfg ~/.config/rtv/rtv.cfg.orig
 cp ~/.config/bat/config ~/.config/bat/config.orig
 
 # Use the ones provided by this repo
@@ -139,7 +141,6 @@ ln -sf ~/.dotfiles/bat/config .config/bat/config
 ln -sf ~/.dotfiles/tmux/tmux.conf .tmux.conf
 ln -sf ~/.dotfiles/mc/mc.ext.ini .config/mc/mc.ext.ini
 ln -sf ~/.dotfiles/mc/ini .config/mc/ini
-ln -sf ~/.dotfiles/rtv/rtv.cfg .config/rtv/rtv.cfg
 ln -sf ~/.dotfiles/eless/eless ~/bin/eless
 ln -sf ~/.dotfiles/edit/edit ~/bin/edit
 ln -sf ~/.dotfiles/yazi ~/.config/yazi
