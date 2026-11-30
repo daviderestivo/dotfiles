@@ -52,7 +52,7 @@ This repository contains my personal dotfiles for macOS. They can also be used o
 - zoxide [[Link](https://github.com/ajeetdsouza/zoxide)]
 
 ## Installation
-### Clone the repo
+### Clone
 ``` bash
 git clone --depth 1 https://github.com/daviderestivo/dotfiles.git ~/.dotfiles
 cd ~/.dotfiles
@@ -63,8 +63,8 @@ git submodule update --init
 - Install [DejaVuSansMono](https://dejavu-fonts.github.io/Download.html) fonts
 - Install [DejaVuSansMonoPowerline](https://github.com/powerline/fonts/tree/master/DejaVuSansMono) fonts
 
-### Install Emacs (only if interested in magit)
-Emacs is required to run magit from the terminal.
+### Install Emacs (optional)
+Emacs is only required if you want to run magit from the terminal.
 
 ``` bash
 brew trust daviderestivo/emacs-head
