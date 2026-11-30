@@ -75,6 +75,7 @@ make
 Emacs is required in order to use magit from console.
 
 ``` bash
+brew trust daviderestivo/emacs-head
 brew tap daviderestivo/emacs-head
 brew install emacs-head --with-cocoa
 ```
