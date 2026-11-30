@@ -10,6 +10,7 @@ minor modifications, they can also be used on GNU/Linux.
 - bash-completion@2 [[Link](https://github.com/scop/bash-completion)]
 - bat [[Link](https://github.com/sharkdp/bat)]
 - coreutils [[Link](https://github.com/coreutils/coreutils)]
+- cmake [[Link](https://cmake.org)]
 - cowsay-ng (Optional) [[Link](https://github.com/daviderestivo/cowsay-ng)]
 - diffutils [[Link](https://www.gnu.org/software/diffutils)]
 - eless [[Link](https://eless.scripter.co)]
@@ -56,21 +57,17 @@ minor modifications, they can also be used on GNU/Linux.
 ``` bash
 git clone --depth 1 https://github.com/daviderestivo/dotfiles.git ~/.dotfiles
 cd ~/.dotfiles
-git submodule init
-git submodule update
+git submodule update --init
 ```
 
 ### Install required fonts
-Intall DejaVuSansMono fonts: https://dejavu-fonts.github.io/Download.html
-Intall DejaVuSansMonoPowerline fonts: https://github.com/powerline/fonts/tree/master/DejaVuSansMono
+- Install [DejaVuSansMono](https://dejavu-fonts.github.io/Download.html) fonts
+- Install [DejaVuSansMonoPowerline](https://github.com/powerline/fonts/tree/master/DejaVuSansMono) fonts
 
 ### Install cmake and compile tmux-mem-cpu-load
 ``` bash
-# Install cmake if not done before
-brew install cmake
-
 # Compile tmux-mem-cpu-load
-cd  ~/.dotfiles/tmux/plugins/tmux-mem-cpu-load
+cd ~/.dotfiles/tmux/plugins/tmux-mem-cpu-load
 cmake . -DCMAKE_OSX_SYSROOT=$(xcrun --show-sdk-path)
 make
 ```
@@ -89,7 +86,7 @@ brew install emacs-head --with-cocoa
 ### Install required packages
 
 ``` bash
-brew install bash bash-completion@2 ruby tmux \
+brew install bash bash-completion@2 cmake ruby tmux \
     reattach-to-user-namespace midnight-commander \
     the_silver_searcher tmuxinator-completion coreutils \
     grep tree bat diffutils yazi ffmpeg sevenzip jq \
@@ -107,11 +104,11 @@ brew install fortune-mod --with-offensive --with-fortune-mod-it --with-fortune-m
 # Install iterm2
 brew install --cask iterm2@beta
 
-Update iTerm2 to load its configuration from `~/.dotfiles/iterm2`. You can change this in iTerm2 under General → Settings → Load settings from a custom folder or URL.
-
 # Install tmuxinator
 gem install tmuxinator
 ```
+
+Update iTerm2 to load its configuration from `~/.dotfiles/iterm2`. You can change this in iTerm2 under General → Settings → Load settings from a custom folder or URL.
 
 ### Link the dotfiles
 ``` bash
@@ -146,26 +143,21 @@ ln -sf ~/.dotfiles/edit/edit ~/bin/edit
 ln -sf ~/.dotfiles/yazi ~/.config/yazi
 ```
 
-### Configure iTerm2
-Open iTerm2 settings and in the "General" section toggle "Load preferences from
-a custom folder or URL" and choose "~/.dotfiles/iterm2" as folder location.
-
 ### Personalize your .bashrc
 If you wish to add additional .bashrc related configurations/aliases you can
 simply create a new .bash_personal:
 
 ``` bash
-touch  ~/.bash_personal
+touch ~/.bash_personal
 ```
 
 and add them there.
 
 ### Note for GNU/Linux users
-- Please comment out the below line in tmux.conf in case you run tmux
-  in GNU/Linux:
-
-  ``` bash
-  set -g default-command "reattach-to-user-namespace -l ${SHELL}"
-  ```
-
-- Please use the standard mc.ext that comes with Midnight Commander
+> **Note:** If you run tmux on GNU/Linux, comment out the following line in `tmux.conf`:
+>
+> ```
+> set -g default-command "reattach-to-user-namespace -l ${SHELL}"
+> ```
+>
+> Also, use the standard `mc.ext` that comes with Midnight Commander instead of the one provided here.
