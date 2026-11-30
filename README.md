@@ -76,7 +76,7 @@ Emacs is required in order to use magit from console.
 
 ``` bash
 brew tap daviderestivo/emacs-head
-brew install emacs-head@31 --with-cocoa
+brew install emacs-head --with-cocoa
 ```
 
 ![Magit](https://raw.githubusercontent.com/daviderestivo/dotfiles/master/screenshots/magit.png)
