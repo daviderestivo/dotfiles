@@ -13,7 +13,7 @@ This repository contains my personal dotfiles for macOS. They can also be used o
 - cowsay-ng (Optional) [[Link](https://github.com/daviderestivo/cowsay-ng)]
 - diffutils [[Link](https://www.gnu.org/software/diffutils)]
 - eless [[Link](https://eless.scripter.co)]
-- emacs [[Link](https://github.com/emacs-mirror/emacs)]
+- emacs (Optional) [[Link](https://github.com/emacs-mirror/emacs)]
 - fd [[Link](https://github.com/sharkdp/fd)]
 - ffmpeg [[Link](https://ffmpeg.org/)]
 - font-symbols-only-nerd-font [[Link](https://github.com/ryanoasis/nerd-fonts)]
