@@ -8,8 +8,8 @@ This repository contains my personal dotfiles for macOS. They can also be used o
 - bash [[Link](https://www.gnu.org/software/bash)]
 - bash-completion@2 [[Link](https://github.com/scop/bash-completion)]
 - bat [[Link](https://github.com/sharkdp/bat)]
-- coreutils [[Link](https://github.com/coreutils/coreutils)]
 - cmake [[Link](https://cmake.org)]
+- coreutils [[Link](https://github.com/coreutils/coreutils)]
 - cowsay-ng (Optional) [[Link](https://github.com/daviderestivo/cowsay-ng)]
 - diffutils [[Link](https://www.gnu.org/software/diffutils)]
 - eless [[Link](https://eless.scripter.co)]
@@ -59,12 +59,12 @@ cd ~/.dotfiles
 git submodule update --init
 ```
 
-### Install required fonts
+### Install fonts
 - Install [DejaVuSansMono](https://dejavu-fonts.github.io/Download.html) fonts
 - Install [DejaVuSansMonoPowerline](https://github.com/powerline/fonts/tree/master/DejaVuSansMono) fonts
 
 ### Install Emacs (only if interested in magit)
-Emacs is required to use magit from the terminal.
+Emacs is required to run magit from the terminal.
 
 ``` bash
 brew trust daviderestivo/emacs-head
@@ -74,7 +74,7 @@ brew install emacs-head --with-cocoa
 
 ![Magit](https://raw.githubusercontent.com/daviderestivo/dotfiles/master/screenshots/magit.png)
 
-### Install required packages
+### Install packages
 
 ``` bash
 brew install bash bash-completion@2 cmake ruby tmux \
@@ -99,7 +99,7 @@ brew install --cask iterm2@beta
 gem install tmuxinator
 ```
 
-Update iTerm2 to load its configuration from `~/.dotfiles/iterm2`. You can change this in iTerm2 under General → Settings → Load settings from a custom folder or URL.
+Configure iTerm2 to load its settings from `~/.dotfiles/iterm2`. You can change this in iTerm2 under General → Settings → Load settings from a custom folder or URL.
 
 ### Compile tmux-mem-cpu-load
 ``` bash
@@ -139,7 +139,7 @@ ln -sf ~/.dotfiles/edit/edit ~/bin/edit
 ln -sf ~/.dotfiles/yazi ~/.config/yazi
 ```
 
-### Personalize your .bashrc
+### Customize your shell
 To add custom configurations or aliases, create a `.bash_personal` file:
 
 ``` bash
@@ -153,4 +153,4 @@ touch ~/.bash_personal
 > set -g default-command "reattach-to-user-namespace -l ${SHELL}"
 > ```
 >
-> Also, use the standard `mc.ext` that comes with Midnight Commander instead of the one provided here.
+> Also, use the standard `mc.ext` file that comes with Midnight Commander.
