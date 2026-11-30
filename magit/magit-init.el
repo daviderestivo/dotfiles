@@ -1,4 +1,4 @@
-;;; magit-init.el - A minimal Emacs config used for magit bash alias
+;;; magit-init.el - A minimal Emacs config used for magit bash alias  -*- lexical-binding: t; -*-
 
 ;;
 ;; Copyright (C) 2018-2025 Davide Restivo
@@ -137,6 +137,7 @@
 (add-to-list 'load-path "~/.dotfiles/magit/packages/treepy.el")
 (add-to-list 'load-path "~/.dotfiles/magit/packages/magit/lisp")
 (add-to-list 'load-path "~/.dotfiles/magit/packages/magit-org-todos.el")
+(add-to-list 'load-path "~/.dotfiles/magit/packages/cond-let")
 
 (require 'magit)
 (require 'magit-org-todos)

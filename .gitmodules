@@ -76,3 +76,6 @@
 [submodule "iterm2/themes"]
 	path = iterm2/themes
 	url = https://github.com/mbadolato/iTerm2-Color-Schemes.git
+[submodule "magit/packages/cond-let"]
+	path = magit/packages/cond-let
+	url = https://github.com/tarsius/cond-let
