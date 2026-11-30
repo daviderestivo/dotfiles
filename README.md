@@ -2,8 +2,7 @@
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 
-This repository contains my personal dotfiles for macOS. With a few
-minor modifications, they can also be used on GNU/Linux.
+This repository contains my personal dotfiles for macOS. They can also be used on GNU/Linux with minor modifications.
 
 ## Present software
 - bash [[Link](https://www.gnu.org/software/bash)]
@@ -64,16 +63,8 @@ git submodule update --init
 - Install [DejaVuSansMono](https://dejavu-fonts.github.io/Download.html) fonts
 - Install [DejaVuSansMonoPowerline](https://github.com/powerline/fonts/tree/master/DejaVuSansMono) fonts
 
-### Install cmake and compile tmux-mem-cpu-load
-``` bash
-# Compile tmux-mem-cpu-load
-cd ~/.dotfiles/tmux/plugins/tmux-mem-cpu-load
-cmake . -DCMAKE_OSX_SYSROOT=$(xcrun --show-sdk-path)
-make
-```
-
 ### Install Emacs (only if interested in magit)
-Emacs is required in order to use magit from console.
+Emacs is required to use magit from the terminal.
 
 ``` bash
 brew trust daviderestivo/emacs-head
@@ -101,7 +92,7 @@ brew install cowsay-ng
 brew tap daviderestivo/fortune-mod
 brew install fortune-mod --with-offensive --with-fortune-mod-it --with-fortune-mod-woody-allen-it
 
-# Install iterm2
+# Install iTerm2
 brew install --cask iterm2@beta
 
 # Install tmuxinator
@@ -110,9 +101,15 @@ gem install tmuxinator
 
 Update iTerm2 to load its configuration from `~/.dotfiles/iterm2`. You can change this in iTerm2 under General → Settings → Load settings from a custom folder or URL.
 
-### Link the dotfiles
+### Compile tmux-mem-cpu-load
 ``` bash
-# Move to your homedir
+cd ~/.dotfiles/tmux/plugins/tmux-mem-cpu-load
+cmake . -DCMAKE_OSX_SYSROOT=$(xcrun --show-sdk-path)
+make
+```
+
+### Create symlinks
+``` bash
 cd ~
 
 # Create directories
@@ -120,7 +117,7 @@ mkdir -p ~/bin
 mkdir -p ~/.config/bat
 mkdir -p ~/.config/mc
 
-# Backup your current dotfiles
+# Backup existing dotfiles (if any)
 cp ~/.bash_profile ~/.bash_profile.orig
 cp ~/.bashrc ~/.bashrc.orig
 cp ~/.tmux.conf ~/.tmux.conf.orig
@@ -128,8 +125,7 @@ cp ~/.config/mc/ini ~/.config/mc/ini.orig
 cp ~/.config/mc/mc.ext.ini ~/.config/mc/mc.ext.ini.orig
 cp ~/.config/bat/config ~/.config/bat/config.orig
 
-# Use the ones provided by this repo
-cd ~
+# Create symlinks to dotfiles
 ln -sf ~/.dotfiles/zshrc .zshrc
 ln -sf ~/.dotfiles/zprofile .zprofile
 ln -sf ~/.dotfiles/bash_profile .bash_profile
@@ -144,14 +140,11 @@ ln -sf ~/.dotfiles/yazi ~/.config/yazi
 ```
 
 ### Personalize your .bashrc
-If you wish to add additional .bashrc related configurations/aliases you can
-simply create a new .bash_personal:
+To add custom configurations or aliases, create a `.bash_personal` file:
 
 ``` bash
 touch ~/.bash_personal
 ```
-
-and add them there.
 
 ### Note for GNU/Linux users
 > **Note:** If you run tmux on GNU/Linux, comment out the following line in `tmux.conf`:
