@@ -1,6 +1,10 @@
 # dotfiles
 
-[![License: GPL v3](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
+<p align="center">
+  <a href="https://www.gnu.org/licenses/gpl-3.0">
+    <img src="https://img.shields.io/badge/License-GPL%20v3-blue.svg" alt="License: GPL v3">
+  </a>
+</p>
 
 This repository contains my personal dotfiles for macOS. They can also be used on GNU/Linux with minor modifications.
 
